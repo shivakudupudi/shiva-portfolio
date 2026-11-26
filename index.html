@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siva Teja | Portfolio</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b14;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  position: sticky;
+  top: 0;
+  background: rgba(8,11,20,0.9);
+  backdrop-filter: blur(12px);
+  z-index: 10;
+  border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+  color: #60a5fa;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  color: #60a5fa;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 10%;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 75px);
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: #60a5fa;
+}
+
+.hero p {
+  color: #94a3b8;
+  font-size: 18px;
+  max-width: 650px;
+  margin-top: 20px;
+}
+
+.tag {
+  color: #60a5fa;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #60a5fa;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h2 {
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+
+h2 span {
+  color: #60a5fa;
+}
+
+.about p {
+  color: #94a3b8;
+  max-width: 750px;
+  font-size: 17px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #1e293b;
+  padding: 25px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #60a5fa;
+}
+
+.card h3 {
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #94a3b8;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  padding: 10px 18px;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 30px;
+  color: #cbd5e1;
+}
+
+.contact p {
+  color: #94a3b8;
+  margin: 10px 0;
+}
+
+.contact a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #1e293b;
+  color: #64748b;
+}
+
+@media(max-width:600px) {
+  nav {
+    padding: 15px 5%;
+  }
+  nav a {
+    margin-left: 10px;
+    font-size: 13px;
+  }
+  section {
+    padding: 60px 7%;
+  }
+  .hero {
+    padding: 60px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">ST.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+  <h1>Hi, I'm <span>Siva Teja</span></h1>
+  <h1>Aspiring AI Developer.</h1>
+  <p>
+    B.Sc. Artificial Intelligence & Machine Learning student,
+    technology enthusiast, and aspiring developer exploring
+    the future of Artificial Intelligence.
+  </p>
+  <a href="#about" class="btn">Explore My Portfolio ↓</a>
+</header>
+
+<section class="about" id="about">
+  <h2>About <span>Me</span></h2>
+  <p>
+    I'm a B.Sc. Artificial Intelligence student passionate about
+    technology, programming, Artificial Intelligence, and Machine Learning.
+    I believe in continuous learning, building new things, and turning
+    ideas into reality through technology. I'm currently developing
+    my programming skills and exploring the world of AI.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My <span>Skills</span></h2>
+  <div class="skills">
+    <div class="skill">C Programming</div>
+    <div class="skill">HTML</div>
+    <div class="skill">Artificial Intelligence</div>
+    <div class="skill">Machine Learning</div>
+    <div class="skill">Technology</div>
+    <div class="skill">Problem Solving</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My <span>Projects</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>
+        My personal website built with HTML and CSS to showcase
+        my skills, interests, and learning journey.
+      </p>
+    </div>
+    <div class="card">
+      <h3>C Programming</h3>
+      <p>
+        Beginner programming exercises and projects exploring
+        the fundamentals of the C language.
+      </p>
+    </div>
+    <div class="card">
+      <h3>AI Learning Journey</h3>
+      <p>
+        Exploring Artificial Intelligence and Machine Learning
+        concepts as I continue developing my technical knowledge.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's <span>Connect</span></h2>
+  <p>Interested in technology, AI, and new opportunities to learn.</p>
+  <p>Instagram: <a href="https://www.instagram.com/shiva_kudupudi____/" target="_blank">@shiva_kudupudi____</a></p>
+  <p>GitHub: <a href="https://github.com/shivakudupudi" target="_blank">github.com/shivakudupudi</a></p>
+</section>
+
+<footer>
+  © 2026 Siva Teja | Built with passion and curiosity.
+</footer>
+
+</body>
+</html>
